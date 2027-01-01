@@ -1,3 +1,4 @@
 2027-01-01T15:40:06Z start 82:2512a653b369a687500be37ec53e2ac8c9458f785c6fdb2015399180a972e27d operator=owner reviewer=manual
 2027-01-01T16:15:42Z start 85:b9caa86d5eb9f720ac48097fb8fd59c332bb208dc41e496212f33681bd2c5a0a operator=owner reviewer=manual
 2027-01-01T16:19:20.380Z resume-claim 85:b9caa86d5eb9f720ac48097fb8fd59c332bb208dc41e496212f33681bd2c5a0a operator=host reviewer=host-cycle-5493f03d31fadf14212f036cc46c28b7
+2027-01-01T16:19:38.961Z controlled-stop 86:3232871159ee10161f3a3db496df64dcf5bc10e41c562c03f82ef9bb6f240f03 operator=host reviewer=host-cycle-5493f03d31fadf14212f036cc46c28b7
